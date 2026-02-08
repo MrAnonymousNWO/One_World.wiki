@@ -1,6 +1,6 @@
 ## 🔍 Special Search
 - [Google PSE Search](https://cse.google.com/cse?cx=86021a982e3a14848#gsc.tab=0)
-- [GitHub Wiki Search](https://github.com/ET-Pioneer/Electric-Technocracy-Pioneers-Community/wiki?query=)
+- [Electric Technocracy Wiki Search](https://github.com/ET-Pioneer/Electric-Technocracy-Pioneers-Community/wiki?query=)
 
 ---
 
