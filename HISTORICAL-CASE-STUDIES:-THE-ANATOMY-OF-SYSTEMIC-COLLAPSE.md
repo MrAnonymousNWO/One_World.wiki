@@ -2,7 +2,7 @@
 
 ---
 
-### 3.1 RWANDA (1994) – THE TOTAL SYSTEM FAILURE
+### RWANDA (1994) – THE TOTAL SYSTEM FAILURE
 **The Event:** In 100 days, approximately 800,000 Tutsis and moderate Hutus were murdered with machetes and small arms.
 **The UN Mechanism:** UNAMIR (United Nations Assistance Mission for Rwanda).
 **The Failure:**
@@ -15,7 +15,7 @@
 
 ---
 
-### 3.2 SREBRENICA (1995) – THE "SAFE AREA" ILLUSION
+### SREBRENICA (1995) – THE "SAFE AREA" ILLUSION
 **The Event:** Over 8,000 Bosniak men and boys were executed in a zone declared "safe" by the UN.
 **The Failure:**
 * **False Security:** The UN declared Srebrenica a "Safe Area" but failed to provide the military hardware to defend it. 
@@ -27,7 +27,7 @@
 
 ---
 
-### 3.3 SRI LANKA (2009) – THE "SILENT" WITHDRAWAL
+### SRI LANKA (2009) – THE "SILENT" WITHDRAWAL
 **The Event:** During the final phase of the civil war, government forces trapped and killed between 40,000 and 70,000 civilians.
 **The Failure:**
 * **Bureaucratic Silence:** UN officials chose not to publish casualty figures to maintain "good relations" with the government.
@@ -36,18 +36,16 @@
 
 ---
 
-### 3.4 MYANMAR / ROHINGYA (2017) – THE VETO AS A WEAPON
+### MYANMAR / ROHINGYA (2017) – THE VETO AS A WEAPON
 **The Event:** A systematic campaign of "clearance operations" led to genocide and the displacement of 740,000 Rohingya Muslims.
 **The Failure:**
 * **Geopolitical Paralysis:** Despite clear evidence of ethnic cleansing, the Security Council was paralyzed. China and Russia utilized the threat of the Veto to block any meaningful sanctions or intervention.
 * **Early Warning Ignored:** The UN had documented the brewing crisis for decades but lacked any mechanism to act against a sovereign state’s "internal affairs."
 **Technocratic Analysis:** A failure of **Algorithmic Neutrality**. The Veto allows individual states to override universal human safety for the sake of regional influence.
 
-
-
 ---
 
-### 4.0 THE SYSTEMIC PATTERN: WHY THIS WILL ALWAYS HAPPEN UNDER THE UN
+### THE SYSTEMIC PATTERN: WHY THIS WILL ALWAYS HAPPEN UNDER THE UN
 
 | Failure Mechanism | Legacy UN Response | Technocratic Solution (ASI) |
 | :--- | :--- | :--- |
