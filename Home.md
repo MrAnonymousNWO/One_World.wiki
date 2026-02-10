@@ -1,7 +1,4 @@
-# THE GREAT TRANSITION
-**Entry ID:** GENESIS-001
-**Status:** DECLASSIFIED / PUBLIC DOMAIN
-**Topic:** The Structural Failure of the Westphalian Order & The Rise of the Electric Technocracy
+# WELCOME TO THE ONE UNITED WORLD WIKI
 
 ---
 
