@@ -4,7 +4,7 @@
 
 ---
 
-# 📘 Electric Technocracy Wiki
+# 📘 One United World Wiki
 
 ## 🧭 Main navigation
 - [[Home]]
