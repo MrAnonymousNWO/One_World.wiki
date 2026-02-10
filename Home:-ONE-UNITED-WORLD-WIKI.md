@@ -194,34 +194,5 @@ The **United World OS** terminated this arrangement.
 - https://nwo.page.gd → 🛍️ Support Shop
 - https://merch.page.gd → 🛒 Support Store
 
-## 15. 🔑 30 Keywords in English (Related to International Law, Treaty Chain, State Succession, NATO, United Nations, etc.)
-1. International Law  
-2. Treaty Chain  
-3. State Succession  
-4. Vienna Convention on Succession of States  
-5. NATO Treaty  
-6. United Nations Charter  
-7. Succession Deed  
-8. Legal Singularity  
-9. Third-Party Custody  
-10. Global Succession Archive  
-11. Juridical Singularity  
-12. Post-Scarcity Governance  
-13. Electric Technocracy  
-14. Technological Singularity  
-15. Universal Basic Income  
-16. Micronations  
-17. State Founding  
-18. ASI Governance  
-19. International Treaties  
-20. NATO Agreements  
-21. UN Resolutions  
-22. Succession Law  
-23. Treaty Obligations  
-24. State Sovereignty  
-25. Legal Succession  
-26. Diplomatic Immunity  
-27. Human Rights Treaties  
-28. Environmental Pacts  
-29. Arms Control Agreements  
-30. Peace Treaties
+## 15. 🔑 Keywords (International Law & Related Topics)
+International Law, Treaty Chain, State Succession, Vienna Convention on Succession of States, NATO Treaty, United Nations Charter, Succession Deed, Legal Singularity, Third-Party Custody, Global Succession Archive, Juridical Singularity, Post-Scarcity Governance, Electric Technocracy, Technological Singularity, Universal Basic Income, Micronations, State Founding, ASI Governance, International Treaties, NATO Agreements, UN Resolutions, Succession Law, Treaty Obligations, State Sovereignty, Legal Succession, Diplomatic Immunity, Human Rights Treaties, Environmental Pacts, Arms Control Agreements, Peace Treaties
