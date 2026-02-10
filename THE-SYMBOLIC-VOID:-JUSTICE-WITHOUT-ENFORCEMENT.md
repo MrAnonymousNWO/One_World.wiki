@@ -1,6 +1,4 @@
-## Vom symbolischen Signal zur exekutiven Realität
-
-**THE LEGACY DIAGNOSIS: THE PAPER TRIBUNAL**
+# **THE LEGACY DIAGNOSIS: THE PAPER TRIBUNAL**
 International criminal justice was the "conscience without arms" of the old world order. It relied on the illusion that morality alone could bind power.
 * **The Cooperation Dependency:** The International Criminal Court (ICC) possessed no police force of its own. It depended entirely on states to extradite their own allies—a structural contradiction that turned justice into a bargaining chip for diplomacy.
 * **Selective Justice:** Because only the weak could be arrested (those without a protecting power), international justice was often perceived as "victor's justice" or a tool of post-colonial pressure.
