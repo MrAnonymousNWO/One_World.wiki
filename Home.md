@@ -1,7 +1,7 @@
 # WELCOME TO THE ONE UNITED WORLD WIKI
 
 ---
-![One United World Wiki](https://github.com/MrAnonymousNWO/One_World/images/One_United_World_Wiki.png)
+![One United World Wiki](https://mranonymousnwo.github.io/One_World/images/One_United_World_Wiki.png)
 
 ### 1. ATHE LEGACY DIAGNOSIS
 Before the activation of the **United World OS**, human civilization operated on a "Ghost System" known as International Law. This era (approx. 1648–2030) was defined by a fundamental architectural error: the attempt to build a global order based on **Voluntary Cooperation** between **Sovereign Entities**.
